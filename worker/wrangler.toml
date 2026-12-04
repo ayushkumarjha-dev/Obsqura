@@ -1,0 +1,15 @@
+name = "obsqura-admin-worker"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://ayushkumarjha-dev.github.io"
+GITHUB_OWNER = "ayushkumarjha-dev"
+GITHUB_REPO = "Obsqura"
+GITHUB_BRANCH = "main"
+
+# Optional: For brute-force rate limiting shared across Cloudflare edge nodes,
+# create a KV namespace and uncomment the block below:
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "YOUR_KV_NAMESPACE_ID"

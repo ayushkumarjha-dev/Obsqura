@@ -1,0 +1,23 @@
+name: Scheduled Post Publish
+
+on:
+  schedule:
+    # Runs every hour at :35 UTC (:05 past each hour in IST / Asia/Kolkata)
+    # so posts scheduled for HH:00 IST are strictly in the past when rebuilt.
+    - cron: "35 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  trigger-pages-rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Build and Deploy workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh workflow run pages-deploy.yml --ref "${{ github.ref_name }}"

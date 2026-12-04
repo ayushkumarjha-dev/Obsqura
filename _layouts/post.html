@@ -34,7 +34,11 @@ tail_includes:
       {% endif %}
 
       {% if page.image %}
-        {% capture src %}src="{{ page.image.path | default: page.image }}"{% endcapture %}
+        {% assign raw_src = page.image.path | default: page.image %}
+        {% unless raw_src contains '://' %}
+          {% assign raw_src = raw_src | relative_url %}
+        {% endunless %}
+        {% capture src %}src="{{ raw_src }}"{% endcapture %}
         {% capture class %}class="preview-img{% if page.image.no_bg %}{{ ' no-bg' }}{% endif %}"{% endcapture %}
         {% capture alt %}alt="{{ page.image.alt | xml_escape | default: "Preview Image" }}"{% endcapture %}
 

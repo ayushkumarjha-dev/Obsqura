@@ -1,0 +1,87 @@
+---
+---
+
+/* prettier-ignore */
+@use 'main{%- if jekyll.environment == "production" -%}.bundle{%- endif -%}';
+
+/* Permanently hide the PWA update notification popup */
+#notification {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  z-index: -9999 !important;
+}
+
+.toast {
+  display: none !important;
+}
+
+/* Responsive inline post figures inserted by Obsqura Admin */
+.content figure[class*="img-"] {
+  margin: 1.5rem 0;
+  max-width: 100%;
+}
+
+.content figure[class*="img-"] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.content figure[class*="img-"] figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-muted-color);
+  text-align: center;
+}
+
+.content figure.img-small {
+  width: min(100%, 320px);
+}
+
+.content figure.img-medium {
+  width: min(100%, 560px);
+}
+
+.content figure.img-large {
+  width: min(100%, 800px);
+}
+
+.content figure.img-full {
+  width: 100%;
+}
+
+.content figure.img-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .content figure.img-left {
+    float: left;
+    margin: 0.35rem 1.5rem 1rem 0;
+  }
+
+  .content figure.img-right {
+    float: right;
+    margin: 0.35rem 0 1rem 1.5rem;
+  }
+
+  .content figure.img-left.img-full,
+  .content figure.img-right.img-full {
+    float: none;
+    margin: 1.5rem 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .content figure.img-left,
+  .content figure.img-right {
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+  }
+}

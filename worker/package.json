@@ -1,0 +1,10 @@
+{
+  "name": "obsqura-admin-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure Cloudflare Worker backend for Obsqura Jekyll admin panel",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}
