@@ -27,7 +27,7 @@
     dialog: document.getElementById("image-upload-dialog"),
     dialogHeading: document.getElementById("image-dialog-heading"),
     form: document.getElementById("image-upload-form"),
-    previewThumb: document.getElementById("image-preview-thumb"),
+    previewSlot: document.getElementById("image-preview-thumb-slot"),
     statsBox: document.getElementById("image-compression-stats"),
     altInput: document.getElementById("img-opt-alt"),
     captionInput: document.getElementById("img-opt-caption"),
@@ -163,8 +163,9 @@
       URL.revokeObjectURL(imgState.previewObjectUrl);
       imgState.previewObjectUrl = null;
     }
-    dom.previewThumb.hidden = true;
-    dom.previewThumb.removeAttribute("src");
+    if (dom.previewSlot) {
+      dom.previewSlot.replaceChildren();
+    }
   }
 
   function closeUploadDialog() {
@@ -211,8 +212,10 @@
 
       cleanupPreviewUrl();
       imgState.previewObjectUrl = URL.createObjectURL(info.blob);
-      dom.previewThumb.src = imgState.previewObjectUrl;
-      dom.previewThumb.hidden = false;
+      const previewImg = document.createElement("img");
+      previewImg.src = imgState.previewObjectUrl;
+      previewImg.alt = "Selected image preview";
+      dom.previewSlot.replaceChildren(previewImg);
 
       const savedPct =
         info.origBytes > 0
@@ -230,8 +233,8 @@
   }
 
   function buildFigureSnippet(repoRootPath, alt, caption, align, size) {
-    const publicSrc = resolveSiteAssetUrl(repoRootPath);
-    const safeSrc = escapeHtmlAttr(publicSrc);
+    // Chirpy's refactor-content.html automatically applies site.baseurl (/Obsqura) to /assets/... images
+    const safeSrc = escapeHtmlAttr(repoRootPath);
     const safeAlt = escapeHtmlAttr(alt);
     const captionHtml = caption
       ? `<figcaption>${escapeHtmlText(caption)}</figcaption>`
