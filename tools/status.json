@@ -1,6 +1,6 @@
 {
-  "next_day": 286,
-  "last_processed": "Cyber Awareness Metrics: Measuring the Human Security Layer",
+  "next_day": 287,
+  "last_processed": "Distributed Security Operations: Running a Global SOC",
   "used_images": [
     "https://images.unsplash.com/photo-1496368077930-c1e31b4e5b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTU0MTB8MHwxfGFsbHx8fHx8fHx8fDE3NjgxMDIzNTR8&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1519575706483-221027bfbb31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTU0MTB8MHwxfGFsbHx8fHx8fHx8fDE3NjgxMDIzNTV8&ixlib=rb-4.1.0&q=80&w=1080",
@@ -285,6 +285,7 @@
     "https://images.unsplash.com/photo-1740560051549-cc6799220d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw1fHxjeWJlcnNlY3VyaXR5JTIwZm9yJTIwZmluYW5jaWFsJTIwYWR2aXNvcnN8ZW58MHwwfHx8MTc5Njk5MTIzMXww&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1763568258533-d0597f86ce62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw3fHxhdXRvbWF0ZWQlMjB2dWxuZXJhYmlsaXR5JTIwc2Nhbm5pbmd8ZW58MHwwfHx8MTc5NzA3ODMwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1720962158937-7ea890052166?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw3fHxjeWJlciUyMHRocmVhdCUyMGRhc2hib2FyZHxlbnwwfDB8fHwxNzk3MTU2NjE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwxfHxodW1hbiUyMHJpc2slMjBhbmFseXRpY3N8ZW58MHwwfHx8MTc5NzI0NTc3N3ww&ixlib=rb-4.1.0&q=80&w=1080"
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwxfHxodW1hbiUyMHJpc2slMjBhbmFseXRpY3N8ZW58MHwwfHx8MTc5NzI0NTc3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "https://images.unsplash.com/photo-1585565931879-9bd1585ea40b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw4fHxnbG9iYWwlMjBuZXR3b3JrJTIwbW9uaXRvcmluZ3xlbnwwfDB8fHwxNzk3MzUzODEyfDA&ixlib=rb-4.1.0&q=80&w=1080"
   ]
 }
