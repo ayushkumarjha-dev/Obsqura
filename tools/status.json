@@ -1,6 +1,6 @@
 {
-  "next_day": 291,
-  "last_processed": "Kubernetes Network Policies: Controlling Pod Communication",
+  "next_day": 292,
+  "last_processed": "Adversarial AI: When Attackers Weaponize Machine Learning",
   "used_images": [
     "https://images.unsplash.com/photo-1496368077930-c1e31b4e5b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTU0MTB8MHwxfGFsbHx8fHx8fHx8fDE3NjgxMDIzNTR8&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1519575706483-221027bfbb31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTU0MTB8MHwxfGFsbHx8fHx8fHx8fDE3NjgxMDIzNTV8&ixlib=rb-4.1.0&q=80&w=1080",
@@ -290,6 +290,7 @@
     "https://images.unsplash.com/photo-1587606690900-6d7ebb2c9cfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwyfHxkYXRhJTIwdGF4b25vbXklMjBsYWJlbHN8ZW58MHwwfHx8MTc5NzQxNjE0MHww&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1774977867808-3163b5410c97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw2fHxiaW9tZXRyaWMlMjBhdXRoZW50aWNhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MHwwfHx8MTc5NzQ3Nzk5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1660644807804-ffacfd7a4137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw2fHxyZWFsJTIwZXN0YXRlJTIwY3liZXJhdHRhY2t8ZW58MHwwfHx8MTc5NzU2MTQzMHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "https://images.unsplash.com/photo-1675627452781-f228fa8f678c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw4fHxuZXR3b3JrJTIwc2VnbWVudGF0aW9uJTIwZmlyZXdhbGx8ZW58MHwwfHx8MTc5NzY0NzM3Mnww&ixlib=rb-4.1.0&q=80&w=1080"
+    "https://images.unsplash.com/photo-1675627452781-f228fa8f678c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw4fHxuZXR3b3JrJTIwc2VnbWVudGF0aW9uJTIwZmlyZXdhbGx8ZW58MHwwfHx8MTc5NzY0NzM3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+    "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwxfHxhZHZlcnNhcmlhbCUyMG5ldXJhbCUyMG5ldHdvcmt8ZW58MHwwfHx8MTc5NzczMjY3NXww&ixlib=rb-4.1.0&q=80&w=1080"
   ]
 }
