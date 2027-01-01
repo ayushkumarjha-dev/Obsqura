@@ -1,6 +1,6 @@
 {
-  "next_day": 303,
-  "last_processed": "Cyber Deception in Depth: Layering Traps Throughout Your Environment",
+  "next_day": 304,
+  "last_processed": "Edge Computing Security: Protecting Distributed Processing Nodes",
   "used_images": [
     "https://images.unsplash.com/photo-1496368077930-c1e31b4e5b44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTU0MTB8MHwxfGFsbHx8fHx8fHx8fDE3NjgxMDIzNTR8&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1519575706483-221027bfbb31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTU0MTB8MHwxfGFsbHx8fHx8fHx8fDE3NjgxMDIzNTV8&ixlib=rb-4.1.0&q=80&w=1080",
@@ -302,6 +302,7 @@
     "https://images.unsplash.com/photo-1581093577421-f561a654a353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwyfHxiaW90ZWNoJTIwbGFib3JhdG9yeSUyMHNlY3VyaXR5fGVufDB8MHx8fDE3OTg0MjcyMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1740560051549-cc6799220d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw3fHxjeWJlcnNlY3VyaXR5JTIwdGVjaG5vbG9neXxlbnwwfDB8fHwxNzk4NTE5NzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
     "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwzfHxjeWJlcnNlY3VyaXR5JTIwcGVyZm9ybWFuY2UlMjBtZXRyaWNzfGVufDB8MHx8fDE3OTg2MDE5NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "https://images.unsplash.com/photo-1729341121786-bc3ef3d90da6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwxfHxob25leSUyMHBvdCUyMG5ldHdvcmt8ZW58MHwwfHx8MTc5ODY4OTExNXww&ixlib=rb-4.1.0&q=80&w=1080"
+    "https://images.unsplash.com/photo-1729341121786-bc3ef3d90da6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHwxfHxob25leSUyMHBvdCUyMG5ldHdvcmt8ZW58MHwwfHx8MTc5ODY4OTExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "https://images.unsplash.com/photo-1660836814985-8523a0d713b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NTQ1NDZ8MHwxfHNlYXJjaHw0fHxkaXN0cmlidXRlZCUyMGVkZ2UlMjBub2Rlc3xlbnwwfDB8fHwxNzk4Nzc1Nzc1fDA&ixlib=rb-4.1.0&q=80&w=1080"
   ]
 }
